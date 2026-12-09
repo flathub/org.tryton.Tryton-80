@@ -2,7 +2,7 @@
     "name": "python3-tryton",
     "buildsystem": "simple",
     "build-commands": [
-        "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"tryton[calendar]==8.0.10\" --no-build-isolation"
+        "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"tryton[calendar]==8.0.11\" --no-build-isolation"
     ],
     "sources": [
         {
@@ -27,8 +27,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/7d/64/31b4ed41393baaea3548d8e8a833ac5bb6fb493ab2c42f6661f07512afcb/tryton-8.0.10-py3-none-any.whl",
-            "sha256": "5994407f8d537f0828a0292583430992c27a49dca16af5989b61a38737f53914"
+            "url": "https://files.pythonhosted.org/packages/b1/4c/cca786cb2a0bbd906fcb6dd7e2fd29ab9968c0d7474e8cf410dfaf946e65/tryton-8.0.11-py3-none-any.whl",
+            "sha256": "b6a23707a003a06befac00ffc3e55e1cce9c704f7489cfea51404daa6ec0bf12"
         },
         {
             "type": "file",
